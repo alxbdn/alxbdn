@@ -19,7 +19,7 @@ I make these apps. They are free and open source. They need no account and are c
 <img src="img/frameworks.svg" width="410" alt="Frameworks: NIST CSF, MITRE ATT&amp;CK and IEC 62443.">&nbsp;&nbsp;
 <img src="img/certifications.svg" width="410" alt="Certifications: CompTIA Security+ and PMI CAPM.">
 
-<p><img src="img/languages.svg" width="834" alt="Languages: French C2, English C2, Spanish B1 and Moroccan Arabic B1."></p>
+<p><img src="img/languages.svg" width="834" alt="Languages: French C2, English C2, Spanish B1 and Moroccan B1."></p>
 
 See my certificates: [Security+](https://www.credly.com/badges/7ae8ad6c-ea99-488d-a513-760adb7f5e96) and [CAPM](https://www.credly.com/badges/8412a6b2-4aaa-45ba-9b5c-f2b50d3cc72f).
 
