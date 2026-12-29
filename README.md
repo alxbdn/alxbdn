@@ -8,7 +8,7 @@
 
 <a href="https://github.com/alxbdn/EzReader"><img src="img/ezreader.svg" width="834" alt="EzReader. Listen to your ebooks. Open the EzReader repository."></a>
 
-<a href="https://github.com/alxbdn/ezdesk"><img src="img/ezdesk.svg" width="410" alt="EzDesk. Move windows with the mouse. Open the EzDesk repository."></a>&nbsp;&nbsp;
+<a href="https://github.com/alxbdn/ezdesk"><img src="img/ezdesk.svg" width="410" alt="EzDesk. Switch desktops with the mouse. Open the EzDesk repository."></a>&nbsp;&nbsp;
 <a href="https://github.com/alxbdn/EzVoice"><img src="img/ezvoice.svg" width="410" alt="EzVoice. Turn text into speech. Open the EzVoice repository."></a>
 
 I make these apps. They are free and open source. They need no account and are completely local.
