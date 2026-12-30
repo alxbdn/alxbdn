@@ -1,8 +1,8 @@
 <div align="center">
 
 <a href="https://www.linkedin.com/in/alexandreboudon/"><img src="img/linkedin.svg" width="52" alt="LinkedIn"></a>&nbsp;&nbsp;
-<a href="https://huggingface.co/alxbdn"><img src="img/huggingface.svg" width="52" alt="Hugging Face"></a>&nbsp;&nbsp;
-<a href="https://www.buymeacoffee.com/alxbdn"><img src="img/coffee.svg" width="52" alt="Buy me a coffee"></a>&emsp;&emsp;
+<a href="https://www.buymeacoffee.com/alxbdn"><img src="img/coffee.svg" width="52" alt="Buy me a coffee"></a>&nbsp;&nbsp;
+<a href="https://huggingface.co/alxbdn"><img src="img/huggingface.svg" width="52" alt="Hugging Face"></a>&emsp;&emsp;
 <a href="https://apps.microsoft.com/search/publisher?name=Alexandre%20Boudon"><img src="img/windows.svg" width="52" alt="My apps on the Microsoft Store"></a>&nbsp;&nbsp;
 <a href="https://github.com/alxbdn/homebrew-ezreader"><img src="img/macos.svg" width="52" alt="EzReader for macOS, with Homebrew"></a>&nbsp;&nbsp;
 <a href="https://github.com/alxbdn/EzReader/releases/latest"><img src="img/linux.svg" width="52" alt="EzReader for Linux, from the latest release"></a>
